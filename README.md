@@ -2,7 +2,7 @@
 
 I’m a **Robotics Research Engineer** and Project Lead at the Ark Foundation Robotics Lab, Plaksha University. I build learning-based locomotion systems for the Unitree Go2. I study how a policy can learn harder obstacle skills while retaining ordinary walking, using feedback from the robot’s own body and recent motion.
 
-[Engineering Résumé](https://bhuvanlakhera.github.io/resume.pdf)
+[Engineering Résumé](https://bhuvanlakhera.github.io/resume.pdf) · [Research CV](https://bhuvanlakhera.github.io/research_cv.pdf) · [Portfolio](https://bhuvanlakhera.github.io/) · [LinkedIn](https://www.linkedin.com/in/bhuvanlakhera/)
 
 ## Research and engineering
 
@@ -11,5 +11,3 @@ I’m a **Robotics Research Engineer** and Project Lead at the Ark Foundation Ro
 - [Robot Policy Tools](https://github.com/BhuvanLakhera/robot-policy-tools) — I wrote this MIT-licensed Python package to check policy inputs and outputs and analyze robot signals offline.
 - [CanSat](https://github.com/BhuvanLakhera/Canister-Satellite-for-Atmospheric-Data-Acquisition) — I designed and integrated the electronics and wireless telemetry for Team NAMBI’s payload. The repository holds design documentation and media.
 - [EduLink](https://github.com/BhuvanLakhera/edulink-offline-learning) — I built the Raspberry Pi integration for our offline learning capstone. I later wrote a standalone Python importer that keeps the last complete content bundle available during interrupted updates.
-
-[Portfolio](https://bhuvanlakhera.github.io/) · [LinkedIn](https://www.linkedin.com/in/bhuvanlakhera/)
