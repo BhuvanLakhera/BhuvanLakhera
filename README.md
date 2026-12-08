@@ -2,6 +2,8 @@
 
 I’m a **Robotics Research Engineer** and Project Lead at the Ark Foundation Robotics Lab, Plaksha University. I build learning-based locomotion systems for the Unitree Go2. I study how a policy can learn harder obstacle skills while retaining ordinary walking, using feedback from the robot’s own body and recent motion.
 
+[Engineering Résumé](https://bhuvanlakhera.github.io/resume.pdf)
+
 ## Research and engineering
 
 - [Go2 RL Locomotion](https://github.com/BhuvanLakhera/go2-rl-locomotion) — I describe the engineering workflow from simulation to runtime integration and share supervised physical demonstrations.
