@@ -2,7 +2,7 @@
 
 I’m a **Robotics Research Engineer** and Project Lead at the Ark Foundation Robotics Lab, Plaksha University. I build and train reinforcement-learning controllers for the Unitree Go2. My research asks how a quadruped can learn to cross harder obstacles using body and joint feedback while retaining ordinary walking skills.
 
-[Engineering Résumé](https://bhuvanlakhera.github.io/resume.pdf?v=52e534c4eb87) · [Research CV](https://bhuvanlakhera.github.io/research_cv.pdf?v=035efff88d19) · [Portfolio](https://bhuvanlakhera.github.io/) · [LinkedIn](https://www.linkedin.com/in/bhuvanlakhera/)
+[Engineering Résumé](https://bhuvanlakhera.github.io/resume.pdf?v=996118c2d119) · [Research CV](https://bhuvanlakhera.github.io/research_cv.pdf?v=66524c62f79e) · [Portfolio](https://bhuvanlakhera.github.io/) · [LinkedIn](https://www.linkedin.com/in/bhuvanlakhera/)
 
 ## Research and engineering
 
